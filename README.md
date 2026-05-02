@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Siva Hemanth 👋
+Aspiring Cloud & DevOps Engineer
 
-<!--
-**sivahemanth03/sivahemanth03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills I'm Building
+- Docker, Kubernetes, GitHub Actions
+- AWS (ECR, EKS), CI/CD Pipelines
+- Node.js, Python
 
-Here are some ideas to get you started:
+## Projects
+### Pizza Pipeline — CI/CD Project
+Full CI/CD pipeline with Docker + Kubernetes + GitHub Actions
+[View Project](https://github.com/sivahemanth03/pizza-pipeline)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- AWS Cloud Practitioner certification
+- Kubernetes CKA certification
